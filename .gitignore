@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime state, outputs, and local secrets
+.night-shift/
+night-shift-out/
+night-shift-state/
+state/
+out/
+*.log
+*.pid
+.env
+.env.*
+config.local.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

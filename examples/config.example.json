@@ -1,0 +1,125 @@
+{
+  "defaults": {
+    "timeout_s": 180,
+    "max_tokens": 4096,
+    "cloud_max_tokens": 8192,
+    "local_max_tokens": 4096,
+    "temperature": 0.3,
+    "backoff_schedule_s": [30, 90, 240],
+    "probe_revive_interval_s": 900,
+    "local_busy_sleep_s": 20,
+    "max_retries": 5,
+    "enable_critique": true,
+    "enable_pii_guard": true,
+    "report_interval_s": 60,
+    "report_every_n_tasks": 5,
+    "graceful_join_timeout_s": 60
+  },
+  "models": [
+    {
+      "id": "openrouter/deepseek-r1-free",
+      "kind": "cloud",
+      "provider": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "deepseek/deepseek-r1:free",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "zero_cost_verified": true,
+      "tier": "strong",
+      "enabled": true,
+      "extra_headers": {
+        "HTTP-Referer": "https://github.com/davidwanner636-glitch/free-model-night-shift",
+        "X-Title": "free-model-night-shift"
+      }
+    },
+    {
+      "id": "openrouter/qwen3-coder-free",
+      "kind": "cloud",
+      "provider": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "qwen/qwen3-coder:free",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "zero_cost_verified": true,
+      "tier": "strong",
+      "enabled": true
+    },
+    {
+      "id": "openrouter/llama-3.3-70b-free",
+      "kind": "cloud",
+      "provider": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "meta-llama/llama-3.3-70b-instruct:free",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "zero_cost_verified": true,
+      "tier": "standard",
+      "enabled": true
+    },
+    {
+      "id": "openrouter/mistral-small-free",
+      "kind": "cloud",
+      "provider": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "mistralai/mistral-small-3.1-24b-instruct:free",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "zero_cost_verified": true,
+      "tier": "standard",
+      "enabled": true
+    },
+    {
+      "id": "openrouter/nemotron-free",
+      "kind": "cloud",
+      "provider": "openrouter",
+      "base_url": "https://openrouter.ai/api/v1",
+      "model": "nvidia/llama-3.1-nemotron-ultra-253b-v1:free",
+      "api_key_env": "OPENROUTER_API_KEY",
+      "zero_cost_verified": true,
+      "tier": "strong",
+      "enabled": true
+    },
+    {
+      "id": "groq/llama-3.3-70b",
+      "kind": "cloud",
+      "provider": "groq",
+      "base_url": "https://api.groq.com/openai/v1",
+      "model": "llama-3.3-70b-versatile",
+      "api_key_env": "GROQ_API_KEY",
+      "zero_cost_verified": true,
+      "allow_free_endpoint": true,
+      "tier": "standard",
+      "enabled": false
+    },
+    {
+      "id": "nvidia/deepseek-r1",
+      "kind": "cloud",
+      "provider": "nvidia",
+      "base_url": "https://integrate.api.nvidia.com/v1",
+      "model": "deepseek-ai/deepseek-r1",
+      "api_key_env": "NVIDIA_API_KEY",
+      "zero_cost_verified": true,
+      "allow_free_endpoint": true,
+      "tier": "strong",
+      "enabled": false
+    },
+    {
+      "id": "local/ollama-qwen",
+      "kind": "local",
+      "provider": "ollama",
+      "base_url": "http://127.0.0.1:11434/v1",
+      "model": "qwen2.5:14b",
+      "api_key_env": "",
+      "local_metrics_url": "http://127.0.0.1:11434/api/ps",
+      "tier": "strong",
+      "enabled": true
+    },
+    {
+      "id": "local/mlx-server",
+      "kind": "local",
+      "provider": "mlx",
+      "base_url": "http://127.0.0.1:8080/v1",
+      "model": "mlx-community/Qwen2.5-32B-Instruct-4bit",
+      "api_key_env": "",
+      "local_metrics_url": "http://127.0.0.1:8080/metrics",
+      "tier": "strong",
+      "enabled": false
+    }
+  ]
+}

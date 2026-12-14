@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "free-model-night-shift"
+version = "1.0.0"
+description = "Turn 10+ free cloud LLMs + your local GPU into an overnight red-blue batch factory. Zero dependencies, strict privacy isolation, Agent Skill ready."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [
+  { name = "davidwanner636-glitch" }
+]
+keywords = [
+  "ai-agents",
+  "agent-skills",
+  "claude-code",
+  "llm",
+  "openrouter",
+  "ollama",
+  "batch-processing",
+  "automation",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/davidwanner636-glitch/free-model-night-shift"
+Repository = "https://github.com/davidwanner636-glitch/free-model-night-shift"
+Issues = "https://github.com/davidwanner636-glitch/free-model-night-shift/issues"
+
+[project.scripts]
+night-shift = "night_shift:main"
+
+[tool.setuptools]
+py-modules = ["night_shift"]
+
+[tool.setuptools.package-dir]
+"" = "skills/free-model-night-shift/scripts"

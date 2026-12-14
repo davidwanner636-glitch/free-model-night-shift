@@ -1,0 +1,40 @@
+{
+  "name": "free-model-night-shift",
+  "owner": {
+    "name": "davidwanner636-glitch",
+    "url": "https://github.com/davidwanner636-glitch"
+  },
+  "metadata": {
+    "description": "Turn 10+ free cloud LLMs and your local GPU into an overnight red-blue batch factory. Zero dependencies, strict privacy isolation, Agent Skill ready.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "free-model-night-shift",
+      "description": "Zero-dependency overnight multi-LLM cluster scheduler & Agent Skill with strict zero-cost whitelist, hard local-only privacy isolation, PII egress guard, per-lane backoff + auto-revive, local GPU polite yield, and cross-model red-blue critique.",
+      "version": "1.0.0",
+      "author": {
+        "name": "davidwanner636-glitch",
+        "url": "https://github.com/davidwanner636-glitch"
+      },
+      "homepage": "https://github.com/davidwanner636-glitch/free-model-night-shift",
+      "repository": "https://github.com/davidwanner636-glitch/free-model-night-shift",
+      "license": "MIT",
+      "keywords": [
+        "ai-agents",
+        "agent-skills",
+        "claude-code",
+        "llm",
+        "openrouter",
+        "ollama",
+        "python",
+        "automation"
+      ],
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/free-model-night-shift"
+      ]
+    }
+  ]
+}
